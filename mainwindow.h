@@ -6,7 +6,7 @@
 #include <QTcpSocket>
 #include <QVector>
 #include <QThread>
-
+#include <QNetworkInterface>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {

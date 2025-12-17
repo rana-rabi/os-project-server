@@ -1,6 +1,8 @@
 #include "mainwindow.h"
 #include "./ui_mainwindow.h"
 
+QString getLocalIPAddress();
+
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
     , ui(new Ui::MainWindow)
@@ -15,7 +17,12 @@ MainWindow::MainWindow(QWidget *parent)
                 ui->logBox->append("-- Server failed to start");
                 return;
             }
+
+            QString ip = getLocalIPAddress();
+
             ui->logBox->append("-- Server started on port 8080");
+            ui->logBox->append("-- Share this IP with clients: " + ip);
+
             ui->startButton->setText("Stop Server");}else{
             for(QTcpSocket *c: clients){
                 c->disconnectFromHost();
@@ -60,4 +67,32 @@ MainWindow::MainWindow(QWidget *parent)
 MainWindow::~MainWindow()
 {
     delete ui;
+}
+
+QString getLocalIPAddress()
+{
+    const QList<QNetworkInterface> interfaces = QNetworkInterface::allInterfaces();
+
+    for (const QNetworkInterface &iface : interfaces) {
+
+        if (!(iface.flags() & QNetworkInterface::IsUp) ||
+            !(iface.flags() & QNetworkInterface::IsRunning) ||
+            (iface.flags() & QNetworkInterface::IsLoopBack) ||
+            iface.humanReadableName().contains("VMware", Qt::CaseInsensitive) ||
+            iface.humanReadableName().contains("Virtual", Qt::CaseInsensitive))
+        {
+            continue;
+        }
+
+        for (const QNetworkAddressEntry &entry : iface.addressEntries()) {
+            QHostAddress ip = entry.ip();
+            if (ip.protocol() == QAbstractSocket::IPv4Protocol &&
+                ip != QHostAddress(QHostAddress::LocalHost))
+            {
+                return ip.toString();
+            }
+        }
+    }
+
+    return "127.0.0.1";
 }

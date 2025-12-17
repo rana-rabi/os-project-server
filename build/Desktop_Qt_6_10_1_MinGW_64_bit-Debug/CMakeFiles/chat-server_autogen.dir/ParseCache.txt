@@ -160,10 +160,12 @@ C:/Users/rana-/Documents/chat-server/mainwindow.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qtransform.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qwindowdefs.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qwindowdefs_win.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtNetwork/QNetworkInterface
  mdp:C:/Qt/6.10.1/mingw_64/include/QtNetwork/QTcpServer
  mdp:C:/Qt/6.10.1/mingw_64/include/QtNetwork/QTcpSocket
  mdp:C:/Qt/6.10.1/mingw_64/include/QtNetwork/qabstractsocket.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtNetwork/qhostaddress.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtNetwork/qnetworkinterface.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtNetwork/qtcpserver.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtNetwork/qtcpsocket.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtNetwork/qtnetwork-config.h
