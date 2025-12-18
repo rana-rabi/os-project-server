@@ -1,98 +1,74 @@
 #include "mainwindow.h"
 #include "./ui_mainwindow.h"
-
-QString getLocalIPAddress();
+#include "TcpServerCommunicator.h"
+#include "SharedMemoryServerCommunicator.h"
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
     , ui(new Ui::MainWindow)
+    , communicator(nullptr)
 {
     ui->setupUi(this);
 
-    server = new QTcpServer(this);
-
     connect(ui->startButton, &QPushButton::clicked, this, [=]() {
-        if(!server->isListening()){
-            if (!server->listen(QHostAddress::Any, 8080)) {
-                ui->logBox->append("-- Server failed to start");
-                return;
+        if(!communicator || !communicator->isRunning()) {
+            // mode selection
+           bool useTCP = ui->tcpRadioButton->isChecked();
+
+            if (useTCP) {
+                communicator = new TcpServerCommunicator(this);
+            } else {
+                communicator = new SharedMemoryServerCommunicator(this);
             }
 
-            QString ip = getLocalIPAddress();
+            // Connect signals
+            connect(communicator, &ICommunicator::started, this, [=]() {
+                ui->logBox->append("-- Server started");
+                ui->logBox->append("-- Connection info: " + communicator->getConnectionInfo());
+                ui->startButton->setText("Stop Server");
+                ui->tcpRadioButton->setEnabled(false);
+                ui->sharedMemoryRadioButton->setEnabled(false);
+            });
 
-            ui->logBox->append("-- Server started on port 8080");
-            ui->logBox->append("-- Share this IP with clients: " + ip);
+            connect(communicator, &ICommunicator::messageReceived, this, [=](QString msg) {
+                ui->logBox->append("(message) " + msg);
+                communicator->sendMessage(msg);
+            });
 
-            ui->startButton->setText("Stop Server");}else{
-            for(QTcpSocket *c: clients){
-                c->disconnectFromHost();
+            connect(communicator, &ICommunicator::clientConnected, this, [=]() {
+                ui->logBox->append("-- Client connected");
+            });
+
+            connect(communicator, &ICommunicator::clientDisconnected, this, [=]() {
+                ui->logBox->append("-- Client disconnected");
+            });
+
+            connect(communicator, &ICommunicator::errorOccurred, this, [=](QString error) {
+                ui->logBox->append("-- Error: " + error);
+            });
+
+            // Start the server
+            if (!communicator->start()) {
+                delete communicator;
+                communicator = nullptr;
             }
-            server->close();
+        } else {
+            // Stop server
+            communicator->stop();
             ui->logBox->append("-- Server stopped");
             ui->startButton->setText("Start Server");
+            ui->tcpRadioButton->setEnabled(true);
+            ui->sharedMemoryRadioButton->setEnabled(true);
+            communicator->deleteLater();
+            communicator = nullptr;
         }
-    });
-
-    connect(server, &QTcpServer::newConnection, this, [=]() {
-        QTcpSocket *client = server->nextPendingConnection();
-        clients.append(client);
-
-        ui->logBox->append("-- Client connected");
-
-        QThread *thread = new QThread(this);
-        client->moveToThread(thread);
-        thread->start();
-
-        connect(client, &QTcpSocket::readyRead, this, [=]() {
-            QByteArray message = client->readAll();
-            ui->logBox->append("(message) " + message);
-
-            for (QTcpSocket *c : clients) {
-                if (c->state() == QAbstractSocket::ConnectedState) {
-                    c->write(message);
-                }
-            }
-        });
-
-        connect(client, &QTcpSocket::disconnected, this, [=]() {
-            ui->logBox->append("-- Client disconnected");
-            clients.removeOne(client);
-            client->deleteLater();
-            thread->quit();
-            thread->deleteLater();
-        });
     });
 }
 
 MainWindow::~MainWindow()
 {
-    delete ui;
-}
-
-QString getLocalIPAddress()
-{
-    const QList<QNetworkInterface> interfaces = QNetworkInterface::allInterfaces();
-
-    for (const QNetworkInterface &iface : interfaces) {
-
-        if (!(iface.flags() & QNetworkInterface::IsUp) ||
-            !(iface.flags() & QNetworkInterface::IsRunning) ||
-            (iface.flags() & QNetworkInterface::IsLoopBack) ||
-            iface.humanReadableName().contains("VMware", Qt::CaseInsensitive) ||
-            iface.humanReadableName().contains("Virtual", Qt::CaseInsensitive))
-        {
-            continue;
-        }
-
-        for (const QNetworkAddressEntry &entry : iface.addressEntries()) {
-            QHostAddress ip = entry.ip();
-            if (ip.protocol() == QAbstractSocket::IPv4Protocol &&
-                ip != QHostAddress(QHostAddress::LocalHost))
-            {
-                return ip.toString();
-            }
-        }
+    if (communicator) {
+        communicator->stop();
     }
-
-    return "127.0.0.1";
+    delete ui;
 }

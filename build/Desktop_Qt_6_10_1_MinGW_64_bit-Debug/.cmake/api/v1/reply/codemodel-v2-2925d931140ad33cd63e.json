@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-Debug-4c17377845e5746a7d7b.json",
+					"jsonFile" : "directory-.-Debug-f390890356dafec58fff.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -44,7 +44,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "chat-server::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-chat-server-Debug-1cf52fa4df0ea166208e.json",
+					"jsonFile" : "target-chat-server-Debug-5d32a2782b919b0ca0e5.json",
 					"name" : "chat-server",
 					"projectIndex" : 0
 				},

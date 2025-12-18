@@ -20,7 +20,7 @@
       <x>10</x>
       <y>40</y>
       <width>431</width>
-      <height>421</height>
+      <height>331</height>
      </rect>
     </property>
     <property name="readOnly">
@@ -58,6 +58,48 @@
     <property name="text">
      <string>Server Logs</string>
     </property>
+   </widget>
+   <widget class="QGroupBox" name="groupBox">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>380</y>
+      <width>431</width>
+      <height>80</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Connection Mode</string>
+    </property>
+    <widget class="QRadioButton" name="tcpRadioButton">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>40</y>
+       <width>111</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Sockets</string>
+     </property>
+     <property name="checked">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QRadioButton" name="sharedMemoryRadioButton">
+     <property name="geometry">
+      <rect>
+       <x>260</x>
+       <y>40</y>
+       <width>151</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Shared Memory</string>
+     </property>
+    </widget>
    </widget>
   </widget>
   <widget class="QMenuBar" name="menubar">

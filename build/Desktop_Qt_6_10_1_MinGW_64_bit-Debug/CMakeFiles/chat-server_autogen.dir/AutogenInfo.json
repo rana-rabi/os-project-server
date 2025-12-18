@@ -346,6 +346,24 @@
 	"HEADERS" : 
 	[
 		[
+			"C:/Users/rana-/Documents/chat-server/ICommunicator.h",
+			"MU",
+			"EWIEGA46WW/moc_ICommunicator.cpp",
+			null
+		],
+		[
+			"C:/Users/rana-/Documents/chat-server/SharedMemoryServerCommunicator.h",
+			"MU",
+			"EWIEGA46WW/moc_SharedMemoryServerCommunicator.cpp",
+			null
+		],
+		[
+			"C:/Users/rana-/Documents/chat-server/TcpServerCommunicator.h",
+			"MU",
+			"EWIEGA46WW/moc_TcpServerCommunicator.cpp",
+			null
+		],
+		[
 			"C:/Users/rana-/Documents/chat-server/mainwindow.h",
 			"MU",
 			"EWIEGA46WW/moc_mainwindow.cpp",
@@ -425,6 +443,16 @@
 	"SETTINGS_FILE" : "C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/chat-server_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
+		[
+			"C:/Users/rana-/Documents/chat-server/SharedMemoryServerCommunicator.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/Users/rana-/Documents/chat-server/TcpServerCommunicator.cpp",
+			"MU",
+			null
+		],
 		[ "C:/Users/rana-/Documents/chat-server/main.cpp", "MU", null ],
 		[ "C:/Users/rana-/Documents/chat-server/mainwindow.cpp", "MU", null ]
 	],

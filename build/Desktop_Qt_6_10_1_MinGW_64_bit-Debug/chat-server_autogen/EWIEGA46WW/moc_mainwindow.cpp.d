@@ -1,7 +1,7 @@
 C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/chat-server_autogen/EWIEGA46WW/moc_mainwindow.cpp: C:/Users/rana-/Documents/chat-server/mainwindow.h \
   C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/chat-server_autogen/moc_predefs.h \
-  C:/Qt/6.10.1/mingw_64/include/QtCore/QThread \
-  C:/Qt/6.10.1/mingw_64/include/QtCore/QVector \
+  C:/Qt/6.10.1/mingw_64/include/QtCore/QObject \
+  C:/Qt/6.10.1/mingw_64/include/QtCore/QString \
   C:/Qt/6.10.1/mingw_64/include/QtCore/q17memory.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/q20functional.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/q20iterator.h \
@@ -39,7 +39,6 @@ C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/
   C:/Qt/6.10.1/mingw_64/include/QtCore/qcontiguouscache.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qdarwinhelpers.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qdatastream.h \
-  C:/Qt/6.10.1/mingw_64/include/QtCore/qdeadlinetimer.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qdebug.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qendian.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qexceptionhandling.h \
@@ -53,7 +52,6 @@ C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/
   C:/Qt/6.10.1/mingw_64/include/QtCore/qglobalstatic.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qhash.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qhashfunctions.h \
-  C:/Qt/6.10.1/mingw_64/include/QtCore/qiodevice.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qiodevicebase.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qiterable.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qiterator.h \
@@ -115,7 +113,6 @@ C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/
   C:/Qt/6.10.1/mingw_64/include/QtCore/qtenvironmentvariables.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qtextstream.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qtformat_impl.h \
-  C:/Qt/6.10.1/mingw_64/include/QtCore/qthread.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qtmetamacros.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qtnoop.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qtpreprocessorsupport.h \
@@ -129,7 +126,6 @@ C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/
   C:/Qt/6.10.1/mingw_64/include/QtCore/qutf8stringview.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qvariant.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qvarlengtharray.h \
-  C:/Qt/6.10.1/mingw_64/include/QtCore/qvector.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qversiontagging.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qxptype_traits.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qyieldcpu.h \
@@ -159,17 +155,6 @@ C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/
   C:/Qt/6.10.1/mingw_64/include/QtGui/qtransform.h \
   C:/Qt/6.10.1/mingw_64/include/QtGui/qwindowdefs.h \
   C:/Qt/6.10.1/mingw_64/include/QtGui/qwindowdefs_win.h \
-  C:/Qt/6.10.1/mingw_64/include/QtNetwork/QNetworkInterface \
-  C:/Qt/6.10.1/mingw_64/include/QtNetwork/QTcpServer \
-  C:/Qt/6.10.1/mingw_64/include/QtNetwork/QTcpSocket \
-  C:/Qt/6.10.1/mingw_64/include/QtNetwork/qabstractsocket.h \
-  C:/Qt/6.10.1/mingw_64/include/QtNetwork/qhostaddress.h \
-  C:/Qt/6.10.1/mingw_64/include/QtNetwork/qnetworkinterface.h \
-  C:/Qt/6.10.1/mingw_64/include/QtNetwork/qtcpserver.h \
-  C:/Qt/6.10.1/mingw_64/include/QtNetwork/qtcpsocket.h \
-  C:/Qt/6.10.1/mingw_64/include/QtNetwork/qtnetwork-config.h \
-  C:/Qt/6.10.1/mingw_64/include/QtNetwork/qtnetworkexports.h \
-  C:/Qt/6.10.1/mingw_64/include/QtNetwork/qtnetworkglobal.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/QMainWindow \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qmainwindow.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qsizepolicy.h \
@@ -190,7 +175,6 @@ C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/allocated_ptr.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/allocator.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/atomic_base.h \
-  C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/atomic_futex.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/atomic_lockfree_defines.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_string.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_string.tcc \
@@ -237,8 +221,6 @@ C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/specfun.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_abs.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_function.h \
-  C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_mutex.h \
-  C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_thread.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_algo.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_algobase.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_bvector.h \
@@ -267,7 +249,6 @@ C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/string_view.tcc \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stringfwd.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/uniform_int_dist.h \
-  C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unique_lock.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unique_ptr.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unordered_map.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unordered_set.h \
@@ -283,7 +264,6 @@ C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/clocale \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cmath \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/compare \
-  C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/condition_variable \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cstddef \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cstdint \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cstdio \
@@ -302,7 +282,6 @@ C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ext/string_conversions.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ext/type_traits.h \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/functional \
-  C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/future \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/initializer_list \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/iosfwd \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/iterator \
@@ -310,7 +289,6 @@ C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/list \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/map \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/memory \
-  C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/mutex \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/new \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/numeric \
   C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/optional \
@@ -397,4 +375,5 @@ C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/sys/types.h \
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
-  C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
+  C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
+  C:/Users/rana-/Documents/chat-server/ICommunicator.h

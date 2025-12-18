@@ -1,6 +1,11 @@
 chat-server_autogen/timestamp: \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/QList \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/QObject \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/QSharedMemory \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/QString \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/QSystemSemaphore \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/QThread \
-	C:/Qt/6.10.1/mingw_64/include/QtCore/QVector \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/QTimer \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/q17memory.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/q20functional.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/q20iterator.h \
@@ -9,6 +14,7 @@ chat-server_autogen/timestamp: \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/q20utility.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/q23type_traits.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/q23utility.h \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qalgorithms.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qalloc.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qanystringview.h \
@@ -19,6 +25,7 @@ chat-server_autogen/timestamp: \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qatomic.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qatomic_cxx11.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qbasicatomic.h \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/qbasictimer.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qbindingstorage.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qbytearray.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qbytearrayalgorithms.h \
@@ -36,11 +43,15 @@ chat-server_autogen/timestamp: \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qcontainerinfo.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qcontainertools_impl.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qcontiguouscache.h \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/qcoreapplication.h \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/qcoreapplication_platform.h \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/qcoreevent.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qdarwinhelpers.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qdatastream.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qdeadlinetimer.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qdebug.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qendian.h \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/qeventloop.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qexceptionhandling.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qflags.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qfloat16.h \
@@ -68,6 +79,7 @@ chat-server_autogen/timestamp: \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qmetatype.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qminmax.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qnamespace.h \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/qnativeinterface.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qnumeric.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qobject.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qobject_impl.h \
@@ -84,6 +96,7 @@ chat-server_autogen/timestamp: \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qset.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qshareddata.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qshareddata_impl.h \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/qsharedmemory.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qsharedpointer.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qsharedpointer_impl.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qsize.h \
@@ -102,6 +115,7 @@ chat-server_autogen/timestamp: \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qswap.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qsysinfo.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qsystemdetection.h \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/qsystemsemaphore.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qtaggedpointer.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qtclasshelpermacros.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qtconfiginclude.h \
@@ -115,6 +129,8 @@ chat-server_autogen/timestamp: \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qtextstream.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qtformat_impl.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qthread.h \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/qtimer.h \
+	C:/Qt/6.10.1/mingw_64/include/QtCore/qtipccommon.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qtmetamacros.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qtnoop.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qtpreprocessorsupport.h \
@@ -128,7 +144,6 @@ chat-server_autogen/timestamp: \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qutf8stringview.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qvariant.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qvarlengtharray.h \
-	C:/Qt/6.10.1/mingw_64/include/QtCore/qvector.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qversiontagging.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qxptype_traits.h \
 	C:/Qt/6.10.1/mingw_64/include/QtCore/qyieldcpu.h \
@@ -601,6 +616,11 @@ chat-server_autogen/timestamp: \
 	C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
 	C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
 	C:/Users/rana-/Documents/chat-server/CMakeLists.txt \
+	C:/Users/rana-/Documents/chat-server/ICommunicator.h \
+	C:/Users/rana-/Documents/chat-server/SharedMemoryServerCommunicator.cpp \
+	C:/Users/rana-/Documents/chat-server/SharedMemoryServerCommunicator.h \
+	C:/Users/rana-/Documents/chat-server/TcpServerCommunicator.cpp \
+	C:/Users/rana-/Documents/chat-server/TcpServerCommunicator.h \
 	C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qtc/package-manager/auto-setup.cmake \
 	C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qtc/package-manager/maintenance_tool_provider.cmake \
 	C:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake \

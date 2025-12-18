@@ -11,10 +11,12 @@
 
 #include <QtCore/QVariant>
 #include <QtWidgets/QApplication>
+#include <QtWidgets/QGroupBox>
 #include <QtWidgets/QLabel>
 #include <QtWidgets/QMainWindow>
 #include <QtWidgets/QMenuBar>
 #include <QtWidgets/QPushButton>
+#include <QtWidgets/QRadioButton>
 #include <QtWidgets/QStatusBar>
 #include <QtWidgets/QTextEdit>
 #include <QtWidgets/QWidget>
@@ -28,6 +30,9 @@ public:
     QTextEdit *logBox;
     QPushButton *startButton;
     QLabel *logsLabel;
+    QGroupBox *groupBox;
+    QRadioButton *tcpRadioButton;
+    QRadioButton *sharedMemoryRadioButton;
     QMenuBar *menubar;
     QStatusBar *statusbar;
 
@@ -40,7 +45,7 @@ public:
         centralwidget->setObjectName("centralwidget");
         logBox = new QTextEdit(centralwidget);
         logBox->setObjectName("logBox");
-        logBox->setGeometry(QRect(10, 40, 431, 421));
+        logBox->setGeometry(QRect(10, 40, 431, 331));
         logBox->setReadOnly(true);
         startButton = new QPushButton(centralwidget);
         startButton->setObjectName("startButton");
@@ -52,6 +57,16 @@ public:
         font.setPointSize(12);
         font.setBold(true);
         logsLabel->setFont(font);
+        groupBox = new QGroupBox(centralwidget);
+        groupBox->setObjectName("groupBox");
+        groupBox->setGeometry(QRect(10, 380, 431, 80));
+        tcpRadioButton = new QRadioButton(groupBox);
+        tcpRadioButton->setObjectName("tcpRadioButton");
+        tcpRadioButton->setGeometry(QRect(20, 40, 111, 25));
+        tcpRadioButton->setChecked(true);
+        sharedMemoryRadioButton = new QRadioButton(groupBox);
+        sharedMemoryRadioButton->setObjectName("sharedMemoryRadioButton");
+        sharedMemoryRadioButton->setGeometry(QRect(260, 40, 151, 25));
         MainWindow->setCentralWidget(centralwidget);
         menubar = new QMenuBar(MainWindow);
         menubar->setObjectName("menubar");
@@ -71,6 +86,9 @@ public:
         MainWindow->setWindowTitle(QCoreApplication::translate("MainWindow", "Server", nullptr));
         startButton->setText(QCoreApplication::translate("MainWindow", "Start Server", nullptr));
         logsLabel->setText(QCoreApplication::translate("MainWindow", "Server Logs", nullptr));
+        groupBox->setTitle(QCoreApplication::translate("MainWindow", "Connection Mode", nullptr));
+        tcpRadioButton->setText(QCoreApplication::translate("MainWindow", "Sockets", nullptr));
+        sharedMemoryRadioButton->setText(QCoreApplication::translate("MainWindow", "Shared Memory", nullptr));
     } // retranslateUi
 
 };

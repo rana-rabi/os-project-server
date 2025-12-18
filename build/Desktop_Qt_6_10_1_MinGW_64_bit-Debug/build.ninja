@@ -73,6 +73,22 @@ build CMakeFiles/chat-server.dir/mainwindow.cpp.obj: CXX_COMPILER__chat-server_u
   OBJECT_DIR = CMakeFiles\chat-server.dir
   OBJECT_FILE_DIR = CMakeFiles\chat-server.dir
 
+build CMakeFiles/chat-server.dir/TcpServerCommunicator.cpp.obj: CXX_COMPILER__chat-server_unscanned_Debug C$:/Users/rana-/Documents/chat-server/TcpServerCommunicator.cpp || cmake_object_order_depends_target_chat-server
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\chat-server.dir\TcpServerCommunicator.cpp.obj.d
+  FLAGS = -DQT_QML_DEBUG -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/chat-server_autogen/include -isystem C:/Qt/6.10.1/mingw_64/include/QtCore -isystem C:/Qt/6.10.1/mingw_64/include -isystem C:/Qt/6.10.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.10.1/mingw_64/include/QtWidgets -isystem C:/Qt/6.10.1/mingw_64/include/QtGui -isystem C:/Qt/6.10.1/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\chat-server.dir
+  OBJECT_FILE_DIR = CMakeFiles\chat-server.dir
+
+build CMakeFiles/chat-server.dir/SharedMemoryServerCommunicator.cpp.obj: CXX_COMPILER__chat-server_unscanned_Debug C$:/Users/rana-/Documents/chat-server/SharedMemoryServerCommunicator.cpp || cmake_object_order_depends_target_chat-server
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\chat-server.dir\SharedMemoryServerCommunicator.cpp.obj.d
+  FLAGS = -DQT_QML_DEBUG -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/rana-/Documents/chat-server/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/chat-server_autogen/include -isystem C:/Qt/6.10.1/mingw_64/include/QtCore -isystem C:/Qt/6.10.1/mingw_64/include -isystem C:/Qt/6.10.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.10.1/mingw_64/include/QtWidgets -isystem C:/Qt/6.10.1/mingw_64/include/QtGui -isystem C:/Qt/6.10.1/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\chat-server.dir
+  OBJECT_FILE_DIR = CMakeFiles\chat-server.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target chat-server
@@ -81,7 +97,7 @@ build CMakeFiles/chat-server.dir/mainwindow.cpp.obj: CXX_COMPILER__chat-server_u
 #############################################
 # Link the executable chat-server.exe
 
-build chat-server.exe: CXX_EXECUTABLE_LINKER__chat-server_Debug CMakeFiles/chat-server.dir/chat-server_autogen/mocs_compilation.cpp.obj CMakeFiles/chat-server.dir/main.cpp.obj CMakeFiles/chat-server.dir/mainwindow.cpp.obj | C$:/Qt/6.10.1/mingw_64/lib/libQt6Widgets.a C$:/Qt/6.10.1/mingw_64/lib/libQt6Network.a C$:/Qt/6.10.1/mingw_64/lib/libQt6Gui.a C$:/Qt/6.10.1/mingw_64/lib/libQt6Core.a C$:/Qt/6.10.1/mingw_64/lib/libQt6EntryPoint.a || chat-server_autogen chat-server_autogen_timestamp_deps
+build chat-server.exe: CXX_EXECUTABLE_LINKER__chat-server_Debug CMakeFiles/chat-server.dir/chat-server_autogen/mocs_compilation.cpp.obj CMakeFiles/chat-server.dir/main.cpp.obj CMakeFiles/chat-server.dir/mainwindow.cpp.obj CMakeFiles/chat-server.dir/TcpServerCommunicator.cpp.obj CMakeFiles/chat-server.dir/SharedMemoryServerCommunicator.cpp.obj | C$:/Qt/6.10.1/mingw_64/lib/libQt6Widgets.a C$:/Qt/6.10.1/mingw_64/lib/libQt6Network.a C$:/Qt/6.10.1/mingw_64/lib/libQt6Gui.a C$:/Qt/6.10.1/mingw_64/lib/libQt6Core.a C$:/Qt/6.10.1/mingw_64/lib/libQt6EntryPoint.a || chat-server_autogen chat-server_autogen_timestamp_deps
   FLAGS = -DQT_QML_DEBUG -g
   LINK_FLAGS = -mwindows
   LINK_LIBRARIES = C:/Qt/6.10.1/mingw_64/lib/libQt6Widgets.a  C:/Qt/6.10.1/mingw_64/lib/libQt6Network.a  C:/Qt/6.10.1/mingw_64/lib/libQt6Gui.a  -ld3d11  -ldxgi  -ldxguid  -ld3d12  C:/Qt/6.10.1/mingw_64/lib/libQt6Core.a  -lmpr  -luserenv  -lmingw32  C:/Qt/6.10.1/mingw_64/lib/libQt6EntryPoint.a  -lshell32  -lws2_32  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
